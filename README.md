@@ -7,7 +7,7 @@
 ## 📖 Overview
 
 This project investigates the role of spatial and temporal variables on the frequency and severity of traffic collisions across Toronto. By analyzing over a decade of collision data, this repository aims to uncover critical patterns that impact road safety and urban planning.
-
+![Map Visual](map.gif)
 ## 🛠️ Data Processing & Methodology
 
 The analysis was conducted entirely in **R**, utilizing reproducible literate programming (RMarkdown).
